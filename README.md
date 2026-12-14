@@ -27,7 +27,7 @@ Small, focused Python scripts that automate routine analyst tasks: validating ac
 | [Login Log IP Extraction & Flagging](https://github.com/MAG-byt/CybersecurityJourney/blob/main/python-security-automation/Login%20Log%20IP%20Extraction%20%26%20Flagging.md) | Uses regex to extract IP addresses from raw login logs and checks each against a list of previously flagged addresses. |
 
 
-### 🛡️ SOC Analysis
+### 🛡️ SOC-DFIR Analysis
 
 Hands-on investigation of suspicious activity: triaging alerts, analysing evidence, extracting indicators and turning findings into detection logic.
 
