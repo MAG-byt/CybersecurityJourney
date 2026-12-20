@@ -1,0 +1,26 @@
+title: LSASS Process Access by Rundll32
+id: 0b810449-0afb-4a6e-9c58-57ec85c37a44
+status: experimental
+description: |
+  Detects rundll32.exe opening the LSASS process. Seen in the OTRF dataset
+  as two accesses from the same rundll32 (GrantedAccess 0x1410, then 0x1fffff)
+  while dumping LSASS memory with comsvcs.dll MiniDump.
+references:
+  - https://securitydatasets.com/notebooks/atomic/windows/credential_access/SDWIN-201018195009.html
+  - https://attack.mitre.org/techniques/T1003/001/
+author: MAG
+date: 2026-12-19
+tags:
+  - attack.credential-access
+  - attack.t1003.001
+logsource:
+  category: process_access
+  product: windows
+detection:
+  selection:
+    TargetImage|endswith: '\lsass.exe'
+    SourceImage|endswith: '\rundll32.exe'
+  condition: selection
+falsepositives:
+  - Very unlikely. rundll32 has no legitimate reason to open LSASS.
+level: high

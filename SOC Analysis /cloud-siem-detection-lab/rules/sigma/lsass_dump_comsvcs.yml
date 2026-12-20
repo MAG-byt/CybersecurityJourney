@@ -1,0 +1,30 @@
+title: LSASS Memory Dump via Comsvcs.dll
+id: 946cf8d9-4f9c-4b92-bf38-378949342e8c
+status: experimental
+description: |
+  Detects rundll32.exe calling the MiniDump function of comsvcs.dll, a built-in Windows DLL,
+  to dump the memory of LSASS so credentials can be extracted offline.
+  Seen in the OTRF dataset as: rundll32.exe comsvcs.dll MiniDump 756 C:\Users\wardog\AppData\Local\Temp\lsass-comsvcs.dmp full,
+  started by powershell.exe as the built-in Administrator account at High integrity.
+references:
+  - https://securitydatasets.com/notebooks/atomic/windows/credential_access/SDWIN-201018195009.html
+  - https://attack.mitre.org/techniques/T1003/001/
+author: MAG
+date: 2026-12-17
+tags:
+  - attack.credential-access
+  - attack.t1003.001
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_img:
+    Image|endswith: '\rundll32.exe'
+  selection_cmd:
+    CommandLine|contains|all:
+      - 'comsvcs'
+      - 'MiniDump'
+  condition: all of selection_*
+falsepositives:
+  - Very unlikely. Legitimate troubleshooting normally uses tools such as ProcDump or Windows Error Reporting (WerFault.exe), not rundll32 with comsvcs.dll.
+level: high
