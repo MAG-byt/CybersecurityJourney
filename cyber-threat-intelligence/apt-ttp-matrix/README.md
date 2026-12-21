@@ -157,7 +157,7 @@ Full detail, including every limitation, is in [methodology.md](methodology.md).
 
 ## 5. Limitations
 
-- **Attribution is uncertain.** The spreadsheet's author warns that many mappings rest on a single incident and may be wrong or out of date.
+- **Attribution is uncertain.** The [spreadsheet's author](https://docs.google.com/spreadsheets/u/1/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/pubhtml) warns that many mappings rest on a single incident and may be wrong or out of date.
 - **Vendors split and merge groups differently,** so one ATT&CK group may cover activity another vendor tracks as several clusters.
 - **ATT&CK coverage is uneven.** Well-studied groups have far more recorded techniques, which affects every count.
 - **Sectors are approximate.** They were derived from free text and are used only as a filter.

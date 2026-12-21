@@ -59,7 +59,7 @@ The dataset was built on 30 Nov 2026.
 
 ## 6. Limitations
 
-1. **Attribution is uncertain.** The spreadsheet's author warns that many mappings rest on a single incident and may be wrong or out of date.
+1. **Attribution is uncertain.** The [spreadsheet's author](https://docs.google.com/spreadsheets/u/1/d/1H9_xaxQHpWaa4O_Son4Gx0YOIzlcBWMsdvePFX68EKU/pubhtml) warns that many mappings rest on a single incident and may be wrong or out of date.
 2. **Vendors draw group boundaries differently.** One ATT&CK group can cover clusters that other vendors track separately, and the reverse.
 3. **ATT&CK reflects public reporting.** Groups that are well studied, or that target Western organisations, have more recorded techniques. A missing technique means *not publicly reported*, not *not used*.
 4. **"Distinctive" is relative to this dataset.** A tool used by 2 of these 88 groups can still be public or for sale (Nmap, DarkComet, Amadey and SystemBC all count as distinctive here). Every link needs checking against the source reporting.
