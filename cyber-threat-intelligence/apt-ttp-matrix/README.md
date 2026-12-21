@@ -166,7 +166,7 @@ Full detail, including every limitation, is in [methodology.md](methodology.md).
 
 ## 6. How it was built
 
-A single HTML page with D3.js for the network view, reading one JSON file built from the spreadsheet and the ATT&CK Enterprise STIX data. I designed the questions each view answers, the filters and the analysis in this write-up. The page code was written with help from Claude, an AI assistant.
+A single HTML page with D3.js for the network view, reading one JSON file built from the spreadsheet and the ATT&CK Enterprise STIX data. I designed the questions each view answers, the filters and the analysis in this write-up. The page code was written with help from Claude.
 
 ## 7. Skills demonstrated
 
