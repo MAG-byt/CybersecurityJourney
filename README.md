@@ -16,6 +16,7 @@ Portfolio pieces demonstrating analytical and technical work across cybersecurit
 |---|---|
 | [Threat Actor Profile - Scattered Spider (G1015)](https://github.com/MAG-byt/CybersecurityJourney/blob/main/cyber-threat-intelligence/Scattered-Spider-Threat-Actor-Profile.md) | Structured intelligence assessment of Scattered Spider, a financially motivated group that breaches organisations through help-desk social engineering. Covers ATT&CK mapping, Kill Chain, infrastructure analysis, Diamond Model and confidence-rated judgements. |
 | [Vulnerability/Exploit Intelligence Brief - CVE-2026-76461](https://github.com/MAG-byt/CybersecurityJourney/blob/main/cyber-threat-intelligence/CVE-2026-76461-Intelligence%20Brief.md) | CVE-2026-76461 is a critical (CVSS 9.8) SQL injection vulnerability in Cisco AsyncOS Software for Cisco Secure Email Gateway (SEG) appliances. |
+| [APT TTP Matrix: State-linked Groups Mapped to ATT&CK](https://github.com/MAG-byt/CybersecurityJourney/tree/main/cyber-threat-intelligence/apt-ttp-matrix) | Interactive explorer of 88 threat groups linked to China, Russia, North Korea, Iran and the Middle East, built from a community APT spreadsheet and MITRE ATT&CK. Walks through technique heat maps, group comparisons, vendor name decoding and shared-tooling analysis, with confidence-rated findings. |
 
 ### 🐍 Python Security Automation
 
