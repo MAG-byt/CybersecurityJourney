@@ -1,0 +1,2366 @@
+{
+ "name": "APT TTP Explorer: Russia",
+ "versions": {
+  "attack": "20",
+  "navigator": "5.2.0",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Techniques MITRE ATT&CK v20.1 records for 17 groups. Score = number of these groups using the technique.",
+ "techniques": [
+  {
+   "techniqueID": "T1001.001",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1003",
+   "tactic": "credential-access",
+   "score": 2,
+   "comment": "APT28, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1003.001",
+   "tactic": "credential-access",
+   "score": 6,
+   "comment": "APT28, Sandworm Team, FIN6, FIN8, Ember Bear, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1003.003",
+   "tactic": "credential-access",
+   "score": 4,
+   "comment": "APT28, Sandworm Team, Dragonfly, FIN6",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1005",
+   "tactic": "collection",
+   "score": 11,
+   "comment": "APT28, Turla, APT29, Sandworm Team, Dragonfly, FIN6, FIN7, Gamaredon Group, Inception, Ember Bear, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1014",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1021.002",
+   "tactic": "lateral-movement",
+   "score": 4,
+   "comment": "APT28, Turla, Sandworm Team, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1025",
+   "tactic": "collection",
+   "score": 3,
+   "comment": "APT28, Turla, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.013",
+   "tactic": "stealth",
+   "score": 3,
+   "comment": "APT28, TA505, Inception",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1030",
+   "tactic": "exfiltration",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1036",
+   "tactic": "stealth",
+   "score": 5,
+   "comment": "APT28, Sandworm Team, TA551, Ember Bear, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1036.005",
+   "tactic": "stealth",
+   "score": 9,
+   "comment": "APT28, Carbanak, Turla, APT29, Sandworm Team, FIN7, Gamaredon Group, Ember Bear, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1037.001",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1037.001",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1039",
+   "tactic": "collection",
+   "score": 3,
+   "comment": "APT28, Gamaredon Group, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1040",
+   "tactic": "credential-access",
+   "score": 2,
+   "comment": "APT28, Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1040",
+   "tactic": "discovery",
+   "score": 2,
+   "comment": "APT28, Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1048.002",
+   "tactic": "exfiltration",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1056.001",
+   "tactic": "collection",
+   "score": 2,
+   "comment": "APT28, Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1056.001",
+   "tactic": "credential-access",
+   "score": 2,
+   "comment": "APT28, Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1057",
+   "tactic": "discovery",
+   "score": 5,
+   "comment": "APT28, Turla, FIN7, Gamaredon Group, Inception",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1059.001",
+   "tactic": "execution",
+   "score": 14,
+   "comment": "APT28, Turla, APT29, Sandworm Team, Dragonfly, FIN6, FIN7, Gamaredon Group, FIN8, TA505, Inception, Ember Bear, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1059.003",
+   "tactic": "execution",
+   "score": 11,
+   "comment": "APT28, Turla, Dragonfly, FIN6, FIN7, Gamaredon Group, FIN8, TA505, TA551, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1068",
+   "tactic": "privilege-escalation",
+   "score": 5,
+   "comment": "APT28, Turla, APT29, FIN6, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1070.004",
+   "tactic": "stealth",
+   "score": 9,
+   "comment": "APT28, APT29, Sandworm Team, Dragonfly, FIN6, Gamaredon Group, FIN8, Ember Bear, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1070.006",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1071.001",
+   "tactic": "command-and-control",
+   "score": 10,
+   "comment": "APT28, Turla, Sandworm Team, Gamaredon Group, FIN8, TA505, Inception, TA551, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1071.003",
+   "tactic": "command-and-control",
+   "score": 2,
+   "comment": "APT28, Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1074.001",
+   "tactic": "collection",
+   "score": 2,
+   "comment": "APT28, Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1074.002",
+   "tactic": "collection",
+   "score": 3,
+   "comment": "APT28, FIN6, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078",
+   "tactic": "stealth",
+   "score": 9,
+   "comment": "APT28, Carbanak, APT29, Sandworm Team, Dragonfly, FIN6, FIN7, FIN8, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078",
+   "tactic": "persistence",
+   "score": 9,
+   "comment": "APT28, Carbanak, APT29, Sandworm Team, Dragonfly, FIN6, FIN7, FIN8, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078",
+   "tactic": "privilege-escalation",
+   "score": 9,
+   "comment": "APT28, Carbanak, APT29, Sandworm Team, Dragonfly, FIN6, FIN7, FIN8, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078",
+   "tactic": "initial-access",
+   "score": 9,
+   "comment": "APT28, Carbanak, APT29, Sandworm Team, Dragonfly, FIN6, FIN7, FIN8, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.004",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.004",
+   "tactic": "persistence",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.004",
+   "tactic": "privilege-escalation",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.004",
+   "tactic": "initial-access",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1083",
+   "tactic": "discovery",
+   "score": 8,
+   "comment": "APT28, Turla, Sandworm Team, Dragonfly, Gamaredon Group, Inception, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1090.002",
+   "tactic": "command-and-control",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1090.003",
+   "tactic": "command-and-control",
+   "score": 5,
+   "comment": "APT28, APT29, Gamaredon Group, Inception, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1091",
+   "tactic": "lateral-movement",
+   "score": 3,
+   "comment": "APT28, FIN7, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1091",
+   "tactic": "initial-access",
+   "score": 3,
+   "comment": "APT28, FIN7, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1092",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1098.002",
+   "tactic": "persistence",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1098.002",
+   "tactic": "privilege-escalation",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1102.002",
+   "tactic": "command-and-control",
+   "score": 6,
+   "comment": "APT28, Carbanak, Turla, Sandworm Team, FIN7, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1105",
+   "tactic": "command-and-control",
+   "score": 11,
+   "comment": "APT28, Turla, APT29, Sandworm Team, Dragonfly, FIN7, Gamaredon Group, FIN8, TA505, TA551, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1110",
+   "tactic": "credential-access",
+   "score": 4,
+   "comment": "APT28, Turla, Dragonfly, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1110.001",
+   "tactic": "credential-access",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1110.003",
+   "tactic": "credential-access",
+   "score": 3,
+   "comment": "APT28, APT29, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1113",
+   "tactic": "collection",
+   "score": 5,
+   "comment": "APT28, Dragonfly, FIN7, Gamaredon Group, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1114.002",
+   "tactic": "collection",
+   "score": 4,
+   "comment": "APT28, APT29, Dragonfly, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1119",
+   "tactic": "collection",
+   "score": 6,
+   "comment": "APT28, FIN6, Gamaredon Group, Ember Bear, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1120",
+   "tactic": "discovery",
+   "score": 3,
+   "comment": "APT28, Turla, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1133",
+   "tactic": "persistence",
+   "score": 5,
+   "comment": "APT28, APT29, Sandworm Team, Dragonfly, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1133",
+   "tactic": "initial-access",
+   "score": 5,
+   "comment": "APT28, APT29, Sandworm Team, Dragonfly, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1134.001",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "APT28, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1134.001",
+   "tactic": "privilege-escalation",
+   "score": 2,
+   "comment": "APT28, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1137.002",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1140",
+   "tactic": "stealth",
+   "score": 7,
+   "comment": "APT28, Turla, Sandworm Team, FIN7, Gamaredon Group, TA505, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1189",
+   "tactic": "initial-access",
+   "score": 4,
+   "comment": "APT28, Turla, Dragonfly, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1190",
+   "tactic": "initial-access",
+   "score": 7,
+   "comment": "APT28, APT29, Sandworm Team, Dragonfly, FIN7, Ember Bear, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1199",
+   "tactic": "initial-access",
+   "score": 4,
+   "comment": "APT28, APT29, Sandworm Team, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1203",
+   "tactic": "execution",
+   "score": 6,
+   "comment": "APT28, APT29, Sandworm Team, Dragonfly, Inception, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1204.001",
+   "tactic": "execution",
+   "score": 10,
+   "comment": "APT28, Turla, APT29, Sandworm Team, FIN7, Gamaredon Group, FIN8, TA505, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1204.002",
+   "tactic": "execution",
+   "score": 13,
+   "comment": "APT28, APT29, Sandworm Team, Dragonfly, FIN6, FIN7, Gamaredon Group, FIN8, TA505, Inception, TA551, Star Blizzard, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1210",
+   "tactic": "lateral-movement",
+   "score": 4,
+   "comment": "APT28, Dragonfly, FIN7, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1211",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1213",
+   "tactic": "collection",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1213.002",
+   "tactic": "collection",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1218.011",
+   "tactic": "stealth",
+   "score": 8,
+   "comment": "APT28, Carbanak, Sandworm Team, FIN7, Gamaredon Group, TA505, TA551, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1221",
+   "tactic": "stealth",
+   "score": 4,
+   "comment": "APT28, Dragonfly, Gamaredon Group, Inception",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1498",
+   "tactic": "impact",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1505.003",
+   "tactic": "persistence",
+   "score": 5,
+   "comment": "APT28, APT29, Sandworm Team, Dragonfly, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1528",
+   "tactic": "credential-access",
+   "score": 2,
+   "comment": "APT28, APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1542.003",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1542.003",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.015",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.015",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1547.001",
+   "tactic": "persistence",
+   "score": 9,
+   "comment": "APT28, Turla, APT29, Dragonfly, FIN6, FIN7, Gamaredon Group, Inception, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1547.001",
+   "tactic": "privilege-escalation",
+   "score": 9,
+   "comment": "APT28, Turla, APT29, Dragonfly, FIN6, FIN7, Gamaredon Group, Inception, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1550.001",
+   "tactic": "lateral-movement",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1550.002",
+   "tactic": "lateral-movement",
+   "score": 2,
+   "comment": "APT28, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1557.004",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1557.004",
+   "tactic": "collection",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1559.002",
+   "tactic": "execution",
+   "score": 3,
+   "comment": "APT28, FIN7, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1560",
+   "tactic": "collection",
+   "score": 4,
+   "comment": "APT28, Dragonfly, FIN6, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1560.001",
+   "tactic": "collection",
+   "score": 4,
+   "comment": "APT28, Turla, FIN8, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1564.001",
+   "tactic": "stealth",
+   "score": 3,
+   "comment": "APT28, FIN7, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1564.003",
+   "tactic": "stealth",
+   "score": 3,
+   "comment": "APT28, FIN7, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1566.001",
+   "tactic": "initial-access",
+   "score": 14,
+   "comment": "APT28, APT29, Sandworm Team, Dragonfly, FIN6, FIN7, Gamaredon Group, FIN8, TA505, Inception, TA551, Star Blizzard, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1567",
+   "tactic": "exfiltration",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1573.001",
+   "tactic": "command-and-control",
+   "score": 3,
+   "comment": "APT28, Inception, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1583.001",
+   "tactic": "resource-development",
+   "score": 8,
+   "comment": "APT28, Sandworm Team, Dragonfly, FIN7, Gamaredon Group, TA505, Star Blizzard, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1583.003",
+   "tactic": "resource-development",
+   "score": 5,
+   "comment": "APT28, Dragonfly, Gamaredon Group, Ember Bear, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1583.006",
+   "tactic": "resource-development",
+   "score": 5,
+   "comment": "APT28, Turla, APT29, FIN7, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1584.008",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1586.002",
+   "tactic": "resource-development",
+   "score": 3,
+   "comment": "APT28, APT29, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1588.002",
+   "tactic": "resource-development",
+   "score": 13,
+   "comment": "APT28, Carbanak, Turla, APT29, Sandworm Team, Dragonfly, FIN6, FIN7, Gamaredon Group, FIN8, TA505, Inception, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1588.007",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1589.001",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1591",
+   "tactic": "reconnaissance",
+   "score": 2,
+   "comment": "APT28, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1595.002",
+   "tactic": "reconnaissance",
+   "score": 6,
+   "comment": "APT28, APT29, Sandworm Team, Dragonfly, Ember Bear, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1596",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1598",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1598.003",
+   "tactic": "reconnaissance",
+   "score": 4,
+   "comment": "APT28, Sandworm Team, Dragonfly, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1669",
+   "tactic": "initial-access",
+   "score": 1,
+   "comment": "APT28",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1684.001",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "APT28, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1685.005",
+   "tactic": "defense-impairment",
+   "score": 3,
+   "comment": "APT28, Dragonfly, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1036.004",
+   "tactic": "stealth",
+   "score": 4,
+   "comment": "Carbanak, FIN6, FIN7, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1219",
+   "tactic": "command-and-control",
+   "score": 3,
+   "comment": "Carbanak, Sandworm Team, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1543.003",
+   "tactic": "persistence",
+   "score": 2,
+   "comment": "Carbanak, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1543.003",
+   "tactic": "privilege-escalation",
+   "score": 2,
+   "comment": "Carbanak, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1686",
+   "tactic": "defense-impairment",
+   "score": 3,
+   "comment": "Carbanak, Dragonfly, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1007",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1012",
+   "tactic": "discovery",
+   "score": 3,
+   "comment": "Turla, Dragonfly, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1016",
+   "tactic": "discovery",
+   "score": 2,
+   "comment": "Turla, Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1016.001",
+   "tactic": "discovery",
+   "score": 4,
+   "comment": "Turla, APT29, Gamaredon Group, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1018",
+   "tactic": "discovery",
+   "score": 6,
+   "comment": "Turla, Sandworm Team, Dragonfly, FIN6, FIN8, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.005",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.010",
+   "tactic": "stealth",
+   "score": 8,
+   "comment": "Turla, Sandworm Team, FIN6, FIN7, Gamaredon Group, FIN8, TA505, TA551",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.011",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1049",
+   "tactic": "discovery",
+   "score": 2,
+   "comment": "Turla, Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1055",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "Turla, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1055",
+   "tactic": "privilege-escalation",
+   "score": 2,
+   "comment": "Turla, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1055.001",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "Turla, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1055.001",
+   "tactic": "privilege-escalation",
+   "score": 2,
+   "comment": "Turla, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1059.005",
+   "tactic": "execution",
+   "score": 7,
+   "comment": "Turla, Sandworm Team, FIN7, Gamaredon Group, TA505, Inception, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1059.006",
+   "tactic": "execution",
+   "score": 4,
+   "comment": "Turla, APT29, Dragonfly, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1059.007",
+   "tactic": "execution",
+   "score": 6,
+   "comment": "Turla, FIN6, FIN7, TA505, Star Blizzard, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1069.001",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1069.002",
+   "tactic": "discovery",
+   "score": 4,
+   "comment": "Turla, Dragonfly, FIN7, Inception",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.003",
+   "tactic": "stealth",
+   "score": 3,
+   "comment": "Turla, APT29, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.003",
+   "tactic": "persistence",
+   "score": 3,
+   "comment": "Turla, APT29, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.003",
+   "tactic": "privilege-escalation",
+   "score": 3,
+   "comment": "Turla, APT29, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.003",
+   "tactic": "initial-access",
+   "score": 3,
+   "comment": "Turla, APT29, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1082",
+   "tactic": "discovery",
+   "score": 8,
+   "comment": "Turla, Sandworm Team, FIN7, Gamaredon Group, FIN8, Inception, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1087.001",
+   "tactic": "discovery",
+   "score": 2,
+   "comment": "Turla, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1087.002",
+   "tactic": "discovery",
+   "score": 6,
+   "comment": "Turla, Sandworm Team, Dragonfly, FIN6, FIN7, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1090",
+   "tactic": "command-and-control",
+   "score": 3,
+   "comment": "Turla, Sandworm Team, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1090.001",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1102",
+   "tactic": "command-and-control",
+   "score": 6,
+   "comment": "Turla, FIN6, Gamaredon Group, FIN8, Inception, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1106",
+   "tactic": "execution",
+   "score": 4,
+   "comment": "Turla, Sandworm Team, Gamaredon Group, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1112",
+   "tactic": "defense-impairment",
+   "score": 6,
+   "comment": "Turla, Dragonfly, Gamaredon Group, FIN8, TA505, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1112",
+   "tactic": "persistence",
+   "score": 6,
+   "comment": "Turla, Dragonfly, Gamaredon Group, FIN8, TA505, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1124",
+   "tactic": "discovery",
+   "score": 2,
+   "comment": "Turla, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1134.002",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1134.002",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1201",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1213.006",
+   "tactic": "collection",
+   "score": 3,
+   "comment": "Turla, Sandworm Team, FIN6",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1518.001",
+   "tactic": "discovery",
+   "score": 3,
+   "comment": "Turla, Gamaredon Group, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.003",
+   "tactic": "privilege-escalation",
+   "score": 3,
+   "comment": "Turla, APT29, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.003",
+   "tactic": "persistence",
+   "score": 3,
+   "comment": "Turla, APT29, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.013",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.013",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1547.004",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1547.004",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1553.006",
+   "tactic": "defense-impairment",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1555.004",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1564.012",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1566.002",
+   "tactic": "initial-access",
+   "score": 7,
+   "comment": "Turla, APT29, Sandworm Team, FIN7, FIN8, TA505, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1567.002",
+   "tactic": "exfiltration",
+   "score": 3,
+   "comment": "Turla, FIN7, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1570",
+   "tactic": "lateral-movement",
+   "score": 3,
+   "comment": "Turla, Sandworm Team, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1584.003",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1584.004",
+   "tactic": "resource-development",
+   "score": 3,
+   "comment": "Turla, Sandworm Team, Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1584.006",
+   "tactic": "resource-development",
+   "score": 2,
+   "comment": "Turla, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1587.001",
+   "tactic": "resource-development",
+   "score": 5,
+   "comment": "Turla, APT29, Sandworm Team, FIN7, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1588.001",
+   "tactic": "resource-development",
+   "score": 3,
+   "comment": "Turla, TA505, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1615",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "Turla",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1685",
+   "tactic": "defense-impairment",
+   "score": 4,
+   "comment": "Turla, FIN6, Gamaredon Group, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1003.002",
+   "tactic": "credential-access",
+   "score": 3,
+   "comment": "APT29, Dragonfly, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1003.004",
+   "tactic": "credential-access",
+   "score": 3,
+   "comment": "APT29, Dragonfly, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1021.007",
+   "tactic": "lateral-movement",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.001",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.002",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "APT29, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.006",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1037",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1037",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1037.004",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1037.004",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1047",
+   "tactic": "execution",
+   "score": 7,
+   "comment": "APT29, Sandworm Team, FIN6, FIN7, Gamaredon Group, FIN8, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1053.005",
+   "tactic": "execution",
+   "score": 10,
+   "comment": "APT29, Sandworm Team, Dragonfly, FIN6, FIN7, Gamaredon Group, FIN8, Ember Bear, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1053.005",
+   "tactic": "persistence",
+   "score": 10,
+   "comment": "APT29, Sandworm Team, Dragonfly, FIN6, FIN7, Gamaredon Group, FIN8, Ember Bear, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1053.005",
+   "tactic": "privilege-escalation",
+   "score": 10,
+   "comment": "APT29, Sandworm Team, Dragonfly, FIN6, FIN7, Gamaredon Group, FIN8, Ember Bear, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1059.009",
+   "tactic": "execution",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1087.004",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1090.004",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1098.005",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1098.005",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1136.003",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1218.005",
+   "tactic": "stealth",
+   "score": 5,
+   "comment": "APT29, FIN7, Gamaredon Group, Inception, TA551",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.008",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.008",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1548.002",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1550.003",
+   "tactic": "lateral-movement",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1553.005",
+   "tactic": "defense-impairment",
+   "score": 2,
+   "comment": "APT29, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1556.007",
+   "tactic": "defense-impairment",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1556.007",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1556.007",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1566.003",
+   "tactic": "initial-access",
+   "score": 2,
+   "comment": "APT29, FIN6",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1568",
+   "tactic": "command-and-control",
+   "score": 2,
+   "comment": "APT29, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1573",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1586.003",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1587.003",
+   "tactic": "resource-development",
+   "score": 2,
+   "comment": "APT29, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1621",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1649",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1651",
+   "tactic": "execution",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1665",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1685.002",
+   "tactic": "defense-impairment",
+   "score": 1,
+   "comment": "APT29",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027",
+   "tactic": "stealth",
+   "score": 3,
+   "comment": "Sandworm Team, Gamaredon Group, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1033",
+   "tactic": "discovery",
+   "score": 6,
+   "comment": "Sandworm Team, Dragonfly, FIN7, Gamaredon Group, FIN8, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1041",
+   "tactic": "exfiltration",
+   "score": 3,
+   "comment": "Sandworm Team, Gamaredon Group, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1072",
+   "tactic": "execution",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1072",
+   "tactic": "lateral-movement",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.002",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "Sandworm Team, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.002",
+   "tactic": "persistence",
+   "score": 2,
+   "comment": "Sandworm Team, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.002",
+   "tactic": "privilege-escalation",
+   "score": 2,
+   "comment": "Sandworm Team, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.002",
+   "tactic": "initial-access",
+   "score": 2,
+   "comment": "Sandworm Team, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1087.003",
+   "tactic": "discovery",
+   "score": 3,
+   "comment": "Sandworm Team, TA505, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1132.001",
+   "tactic": "command-and-control",
+   "score": 2,
+   "comment": "Sandworm Team, TA551",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1195",
+   "tactic": "initial-access",
+   "score": 2,
+   "comment": "Sandworm Team, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1195.002",
+   "tactic": "initial-access",
+   "score": 3,
+   "comment": "Sandworm Team, Dragonfly, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1485",
+   "tactic": "impact",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1486",
+   "tactic": "impact",
+   "score": 4,
+   "comment": "Sandworm Team, FIN7, FIN8, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1489",
+   "tactic": "impact",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1490",
+   "tactic": "impact",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1491.002",
+   "tactic": "impact",
+   "score": 2,
+   "comment": "Sandworm Team, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1499",
+   "tactic": "impact",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1539",
+   "tactic": "credential-access",
+   "score": 2,
+   "comment": "Sandworm Team, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1555.003",
+   "tactic": "credential-access",
+   "score": 5,
+   "comment": "Sandworm Team, FIN6, TA505, Inception, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1561.002",
+   "tactic": "impact",
+   "score": 2,
+   "comment": "Sandworm Team, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1571",
+   "tactic": "command-and-control",
+   "score": 4,
+   "comment": "Sandworm Team, FIN7, Gamaredon Group, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1583",
+   "tactic": "resource-development",
+   "score": 3,
+   "comment": "Sandworm Team, Ember Bear, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1583.004",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1584.005",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1585.001",
+   "tactic": "resource-development",
+   "score": 2,
+   "comment": "Sandworm Team, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1585.002",
+   "tactic": "resource-development",
+   "score": 2,
+   "comment": "Sandworm Team, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1586.001",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1588.006",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1589.002",
+   "tactic": "reconnaissance",
+   "score": 2,
+   "comment": "Sandworm Team, TA551",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1589.003",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1590.001",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1591.002",
+   "tactic": "reconnaissance",
+   "score": 2,
+   "comment": "Sandworm Team, Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1592.002",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1593",
+   "tactic": "reconnaissance",
+   "score": 2,
+   "comment": "Sandworm Team, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1594",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "Sandworm Team",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1608.001",
+   "tactic": "resource-development",
+   "score": 5,
+   "comment": "Sandworm Team, FIN7, Gamaredon Group, TA505, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1021.001",
+   "tactic": "lateral-movement",
+   "score": 4,
+   "comment": "Dragonfly, FIN6, FIN7, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1036.010",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1059",
+   "tactic": "execution",
+   "score": 4,
+   "comment": "Dragonfly, FIN6, FIN7, Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1071.002",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1098.007",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1098.007",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1110.002",
+   "tactic": "credential-access",
+   "score": 2,
+   "comment": "Dragonfly, FIN6",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1135",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1136.001",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1187",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1564.002",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Dragonfly",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1598.002",
+   "tactic": "reconnaissance",
+   "score": 2,
+   "comment": "Dragonfly, Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1608.004",
+   "tactic": "resource-development",
+   "score": 2,
+   "comment": "Dragonfly, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1046",
+   "tactic": "discovery",
+   "score": 3,
+   "comment": "FIN6, Ember Bear, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1048.003",
+   "tactic": "exfiltration",
+   "score": 2,
+   "comment": "FIN6, FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1095",
+   "tactic": "command-and-control",
+   "score": 3,
+   "comment": "FIN6, Gamaredon Group, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1134",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "FIN6",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1134",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "FIN6",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1553.002",
+   "tactic": "defense-impairment",
+   "score": 3,
+   "comment": "FIN6, FIN7, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1555",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "FIN6",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1560.003",
+   "tactic": "collection",
+   "score": 1,
+   "comment": "FIN6",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1569.002",
+   "tactic": "execution",
+   "score": 2,
+   "comment": "FIN6, FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1572",
+   "tactic": "command-and-control",
+   "score": 3,
+   "comment": "FIN6, FIN7, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1573.002",
+   "tactic": "command-and-control",
+   "score": 3,
+   "comment": "FIN6, FIN8, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1008",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1021.004",
+   "tactic": "lateral-movement",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1021.005",
+   "tactic": "lateral-movement",
+   "score": 2,
+   "comment": "FIN7, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.016",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "FIN7, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1071.004",
+   "tactic": "command-and-control",
+   "score": 2,
+   "comment": "FIN7, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1125",
+   "tactic": "collection",
+   "score": 2,
+   "comment": "FIN7, Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1497.002",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1497.002",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.011",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1546.011",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1558.003",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1591.004",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1608.005",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1620",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "FIN7, Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1674",
+   "tactic": "execution",
+   "score": 1,
+   "comment": "FIN7",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1001",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1020",
+   "tactic": "exfiltration",
+   "score": 3,
+   "comment": "Gamaredon Group, Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.004",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.012",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.015",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1080",
+   "tactic": "lateral-movement",
+   "score": 2,
+   "comment": "Gamaredon Group, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1102.003",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1137",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1480",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1491.001",
+   "tactic": "impact",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1497.001",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1497.001",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1534",
+   "tactic": "lateral-movement",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1559.001",
+   "tactic": "execution",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1561.001",
+   "tactic": "impact",
+   "score": 1,
+   "comment": "Gamaredon Group",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1568.001",
+   "tactic": "command-and-control",
+   "score": 2,
+   "comment": "Gamaredon Group, TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1055.004",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1055.004",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1482",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1588.003",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "FIN8",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1069",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1218.007",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "TA505",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1552.001",
+   "tactic": "credential-access",
+   "score": 3,
+   "comment": "TA505, Ember Bear, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1218.010",
+   "tactic": "stealth",
+   "score": 2,
+   "comment": "Inception, TA551",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1518",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "Inception",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1027.003",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "TA551",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1568.002",
+   "tactic": "command-and-control",
+   "score": 1,
+   "comment": "TA551",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1021",
+   "tactic": "lateral-movement",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.001",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.001",
+   "tactic": "persistence",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.001",
+   "tactic": "privilege-escalation",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1078.001",
+   "tactic": "initial-access",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1114",
+   "tactic": "collection",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1585",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1588.005",
+   "tactic": "resource-development",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1595.001",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1654",
+   "tactic": "discovery",
+   "score": 1,
+   "comment": "Ember Bear",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1114.003",
+   "tactic": "collection",
+   "score": 1,
+   "comment": "Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1550.004",
+   "tactic": "lateral-movement",
+   "score": 1,
+   "comment": "Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1589",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "comment": "Star Blizzard",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1056.003",
+   "tactic": "collection",
+   "score": 1,
+   "comment": "Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1056.003",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "Winter Vivern",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1114.001",
+   "tactic": "collection",
+   "score": 2,
+   "comment": "Winter Vivern, RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1056.002",
+   "tactic": "collection",
+   "score": 1,
+   "comment": "RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1056.002",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1202",
+   "tactic": "stealth",
+   "score": 1,
+   "comment": "RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1537",
+   "tactic": "exfiltration",
+   "score": 1,
+   "comment": "RedCurl",
+   "enabled": true
+  },
+  {
+   "techniqueID": "T1552.002",
+   "tactic": "credential-access",
+   "score": 1,
+   "comment": "RedCurl",
+   "enabled": true
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#e6f2f2",
+   "#0b5d63"
+  ],
+  "minValue": 0,
+  "maxValue": 14
+ },
+ "selectTechniquesAcrossTactics": true
+}
